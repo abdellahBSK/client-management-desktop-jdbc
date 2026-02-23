@@ -1,0 +1,76 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+.flattened-pom.xml
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.iws
+*.ipr
+out/
+*.sublime-project
+*.sublime-workspace
+
+# Eclipse
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.cover
+.hypothesis/
+
+# IntelliJ
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+
+# OS
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.LSOverride
+
+# Build artifacts
+.gradle
+build/
+dist/
+bin/
+
+# Test coverage
+coverage/
+*.lcov
+
+# JVM
+*.log
+jvm.properties
+hs_err_pid*
+
+# IDE temp files
+*.tmp
+.temp/
+temp/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Node (if using npm in future)
+node_modules/
+package-lock.json
+
+# Database backups
+*.sql.backup
+*.db.backup
