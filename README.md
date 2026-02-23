@@ -172,19 +172,4 @@ To add a new entity (e.g. **Product**):
 - Internationalisation (i18n) with `ResourceBundle`
 
 :::::::::::::::::::::::::::::::::::::::::::::::::::::::::::
-# 1. Run the SQL schema
-mysql -u root -p < schema.sql
-# 2. Edit credentials
-# Open: src/main/resources/db.properties
-# Set db.username and db.password
-# 3. Build
-cd "c:\Users\Qusai\Documents\ILISI_S3\JAKARTA\Gestion Client"
-mvn clean package
-# 4. Run
-java -jar target/gestion-client-1.0.0.jar
-IMPORTANT
-
-Maven must be installed and in PATH. Download from https://maven.apache.org/download.cgi and add the 
-bin
- directory to your system PATH.
 
